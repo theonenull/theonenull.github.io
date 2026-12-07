@@ -1,0 +1,100 @@
+# ==============================================================
+# NexT 主题配置（覆盖 node_modules/hexo-theme-next 默认值）
+# 完整说明：https://theme-next.js.org/docs/
+# ==============================================================
+
+# 主题风格：Muse / Mist / Pisces / Gemini
+scheme: mist
+
+# 深色模式（跟随系统，可手动切换）
+darkmode: true
+
+# 菜单
+menu:
+  home: / || fa fa-home
+  archives: /archives/ || fa fa-archive
+  categories: /categories/ || fa fa-th
+  tags: /tags/ || fa fa-tags
+  about: /about/ || fa fa-user
+
+menu_settings:
+  icons: true
+  badges: true
+
+sidebar:
+  position: left
+  width: 280
+  display: always
+  padding: 18
+
+# 站点建立时间，用于页脚版权
+footer:
+  since: 2022
+  icon:
+    name: fa fa-heart
+    animated: true
+
+# 文章元信息
+post_meta:
+  item_text: true
+  created_at: true
+  updated_at: false
+  categories: true
+
+# 代码块
+codeblock:
+  highlight_theme: normal
+  copy_button:
+    enable: true
+    show_result: true
+  border_radius: 6
+
+# 阅读进度条
+reading_progress:
+  enable: true
+  position: top
+  color: "#222"
+  height: 2px
+
+# 回到顶部
+back2top:
+  enable: true
+  sidebar: false
+  scrollpercent: true
+
+# 本地搜索（依赖 hexo-generator-searchdb）
+local_search:
+  enable: true
+  trigger: auto
+  top_n_per_article: 1
+  unescape: false
+  preload: false
+
+# 文章目录
+toc:
+  enable: true
+  number: true
+  wrap: true
+  expand_all: false
+  max_depth: 3
+
+# 动画
+motion:
+  enable: true
+  async: false
+  transition:
+    post_block: fadeIn
+    post_header: fadeInDown
+    post_body: fadeIn
+    coll_header: fadeInLeft
+    sidebar: fadeInUp
+
+# 文章版权声明
+post_copyright:
+  enable: true
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+# 字体使用系统默认，不加载外部字体（国内访问更快）
+font:
+  enable: false
