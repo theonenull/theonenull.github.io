@@ -47,6 +47,13 @@ importers:
       hexo-theme-next:
         specifier: ^8.29.1
         version: 8.29.1
+    devDependencies:
+      '@fortawesome/fontawesome-free':
+        specifier: ^7.3.1
+        version: 7.3.1
+      animate.css:
+        specifier: ^3.1.1
+        version: 3.1.1
 
 packages:
 
@@ -84,6 +91,10 @@ packages:
     resolution: {integrity: sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw==}
     engines: {node: '>=18'}
 
+  '@fortawesome/fontawesome-free@7.3.1':
+    resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
+    engines: {node: '>=6'}
+
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
 
@@ -101,6 +112,9 @@ packages:
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
+
+  animate.css@3.1.1:
+    resolution: {integrity: sha512-tvsK8x2vQLIcHpxy/KjmGx7MtlQ5BZsuiBDmrty7TvRF3mGVhhG2Nuue2DN6fXBfqIKw7i1SKQ4Cuk2ReojNHQ==}
 
   ansi-regex@6.6.0:
     resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
@@ -1020,6 +1034,8 @@ snapshots:
 
   '@csstools/css-tokenizer@3.0.4': {}
 
+  '@fortawesome/fontawesome-free@7.3.1': {}
+
   '@types/trusted-types@2.0.7':
     optional: true
 
@@ -1030,6 +1046,8 @@ snapshots:
   abbrev@3.0.1: {}
 
   agent-base@7.1.4: {}
+
+  animate.css@3.1.1: {}
 
   ansi-regex@6.6.0: {}
 

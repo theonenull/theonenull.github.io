@@ -98,3 +98,9 @@ post_copyright:
 # 字体使用系统默认，不加载外部字体（国内访问更快）
 font:
   enable: false
+
+# 静态资源本地化，避免依赖 cdnjs（国内访问更稳）
+vendors:
+  fontawesome: /lib/font-awesome/css/all.min.css
+  animate_css: /lib/animate.css/animate.min.css
+  local_search: /lib/hexo-generator-searchdb/search.js
