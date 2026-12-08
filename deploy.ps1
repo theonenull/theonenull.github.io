@@ -1,4 +1,4 @@
-# 一键发布博客到 GitHub Pages
+﻿# 一键发布博客到 GitHub Pages
 # 用法：在 PowerShell 里执行  .\deploy.ps1
 # 如果报 SSH 权限错误，检查第 8 行的 HOME 设置
 
@@ -19,8 +19,12 @@ npx hexo deploy
 
 Write-Host "==> 备份源码到 source 分支" -ForegroundColor Cyan
 git add -A
-$msg = "update: " + (Get-Date -Format "yyyy-MM-dd HH:mm")
-git commit -m $msg 2>$null
+if (git diff --cached --quiet) {
+    Write-Host "（源码无变化，跳过 commit）"
+} else {
+    $msg = "update: " + (Get-Date -Format "yyyy-MM-dd HH:mm")
+    git commit -m $msg
+}
 git push origin master:source
 
 Write-Host "`n完成！约 1 分钟后访问 https://theonenull.github.io/" -ForegroundColor Green
