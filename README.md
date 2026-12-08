@@ -1,6 +1,6 @@
 # SQT 的博客
 
-基于 **Hexo 8** + **NexT 8** 主题的个人博客，发布在 GitHub Pages：<https://theonenull.github.io/>
+基于 **Hexo 8** + **Butterfly 5** 主题的个人博客，发布在 GitHub Pages：<https://theonenull.github.io/>
 
 ## 目录说明
 
@@ -9,8 +9,9 @@
 | `source/_posts/` | 文章（Markdown），**你主要改这里** |
 | `source/about/index.md` | 关于页 |
 | `source/tags/`、`source/categories/` | 标签页、分类页（自动汇总） |
+| `source/img/` | 站内图片：`banner.svg` 首页大图、`avatar.svg` 头像 |
 | `_config.yml` | 站点配置：标题、作者、网址、部署 |
-| `_config.next.yml` | 主题配置：菜单、配色、搜索、代码块 |
+| `_config.butterfly.yml` | 主题配置：菜单、配色、封面、侧栏、搜索、代码块 |
 | `scaffolds/post.md` | 新建文章的模板 |
 | `deploy.ps1` | 一键发布脚本 |
 | `themes/` | 空（主题装在 node_modules 里） |
@@ -68,12 +69,16 @@ npx hexo server
 ## 想改的外观
 
 - 站点标题/副标题/描述/作者：`_config.yml` 顶部的 `title`、`subtitle`、`description`、`author`
-- 主题风格（mist / muse / pisces / gemini）：`_config.next.yml` 的 `scheme`
-- 菜单、深色模式、代码高亮、目录：`_config.next.yml`
-- 头像：把图片放到 `source/images/`，在 `_config.next.yml` 加 `avatar: /images/xxx.png`
+- 菜单：`_config.butterfly.yml` 的 `menu`
+- 首页大图、头像：换成 `source/img/banner.svg`、`source/img/avatar.svg`（或改 `default_top_img` / `avatar` 的路径）
+- 首屏打字机文字：`_config.butterfly.yml` 的 `subtitle`
+- 侧栏卡片：`aside` 段（个人资料、公告、最近文章、分类、标签、归档）
+- 深色模式、代码块、搜索：`_config.butterfly.yml` 对应段
 
 ## 已知信息
 
 - Node 版本：v25.2.1，包管理器用的 pnpm
 - 主题和部署插件在 `package.json` 的 dependencies 里，换机器后先 `pnpm install`
-- 依赖已改为本地加载（font-awesome、animate.css、search.js），不依赖 cdnjs，国内访问更快
+- 主题是 `hexo-theme-butterfly@5.7.3`，配 `hexo-renderer-pug`、`hexo-wordcount`、`hexo-butterfly-extjs`
+- 所有静态资源本地加载（`CDN.third_party_provider: local`），不依赖 cdnjs，国内访问更快
+- `package.json` 里还留着 `hexo-theme-next`，已不再使用，可随时 `pnpm remove hexo-theme-next`

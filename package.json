@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "hexo": "^8.0.0",
+    "hexo-butterfly-extjs": "^1.5.9",
     "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
@@ -21,10 +22,13 @@
     "hexo-generator-tag": "^2.0.0",
     "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-marked": "^7.0.0",
+    "hexo-renderer-pug": "^3.0.0",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
+    "hexo-theme-butterfly": "^5.7.3",
     "hexo-theme-landscape": "^1.0.0",
-    "hexo-theme-next": "^8.29.1"
+    "hexo-theme-next": "^8.29.1",
+    "hexo-wordcount": "^6.0.1"
   },
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",

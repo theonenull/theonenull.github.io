@@ -1,0 +1,198 @@
+# ==============================================================
+# Butterfly 主题配置（覆盖主题默认值）
+# 完整说明：https://butterfly.js.org/
+# 未在这里出现的配置项，使用主题自带默认值
+# ==============================================================
+
+# 导航栏
+nav:
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+# 菜单
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-user
+
+# 代码块
+code_blocks:
+  theme: light
+  macStyle: true
+  height_limit: 400
+  shrink: true
+  copy: true
+  language: true
+
+# 社交图标
+social:
+  fab fa-github: https://github.com/theonenull || Github || '#24292e'
+
+# 站点图标与头像
+favicon: /img/favicon.ico
+avatar:
+  img: /img/avatar.svg
+  effect: false
+
+# 顶部大图
+default_top_img: /img/banner.svg
+index_top_img_height: 100vh
+
+# 首页副标题（打字机效果）
+subtitle:
+  enable: true
+  effect: true
+  sub:
+    - 记录 · 折腾 · 思考
+    - 把踩过的坑记下来
+    - 慢慢变成一个更好的人
+
+# 封面：没有配图，全部关闭，避免出现空白占位
+cover:
+  index_enable: false
+  aside_enable: false
+  archives_enable: false
+
+# 首页文章布局：1 左图右文 / 2 右图左文 / 3 左右交替 / 4 上图下文
+index_layout: 3
+index_post_content:
+  method: 3
+  length: 300
+
+# 页脚
+footer:
+  owner:
+    enable: true
+    since: 2022
+  copyright:
+    enable: true
+    version: true
+
+# 侧边栏卡片
+aside:
+  enable: true
+  position: right
+  card_author:
+    enable: true
+    description: 记录技术学习与折腾日常
+    button:
+      enable: true
+      icon: fab fa-github
+      text: GitHub
+      link: https://github.com/theonenull
+  card_announcement:
+    enable: true
+    content: 欢迎来到 SQT 的博客，随便看看。
+  card_recent_post:
+    enable: true
+    limit: 5
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+  card_tags:
+    enable: true
+    limit: 40
+    color: true
+  card_archives:
+    enable: true
+    type: monthly
+    format: YYYY年MM月
+    order: -1
+    limit: 8
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+
+# 深色模式
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+
+# 文章字数统计
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+# 不蒜子访问统计（第三方，国内有时不稳定，默认关闭）
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
+# 本地搜索
+search:
+  use: local_search
+  placeholder: 搜索文章
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+
+# 加载动画
+preloader:
+  enable: true
+  source: 1
+
+# 页面切换动画
+enter_transitions: true
+
+# 首屏显示模式：light / dark
+display_mode: light
+
+# 图片懒加载
+lazyload:
+  enable: true
+  field: site
+  placeholder:
+
+# 图片灯箱
+lightbox: fancybox
+
+# 资源加载：全部本地化，不依赖外部 CDN
+CDN:
+  internal_provider: local
+  third_party_provider: local
+  version: true
+
+# 圆角
+rounded_corners_ui: true
+
+# 文章目录
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: false
+  scroll_percent: true
+
+# 文章版权
+post_copyright:
+  enable: true
+  decode: false
+  author_href: https://github.com/theonenull
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+# 相关文章推荐
+related_post:
+  enable: true
+  limit: 3
+  date_type: created
+
+# 文章过期提醒
+noticeOutdate:
+  enable: true
+  style: flat
+  limit_day: 365
+  position: top
+  message_prev: 本文已有
+  message_next: 天没有更新，内容可能已经过时。

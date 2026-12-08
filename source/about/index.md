@@ -11,7 +11,7 @@ comments: false
 
 ## 关于这个站
 
-- 由 [Hexo](https://hexo.io/) 驱动，主题是 [NexT](https://theme-next.js.org/)
+- 由 [Hexo](https://hexo.io/) 驱动，主题是 [Butterfly](https://butterfly.js.org/)
 - 托管在 GitHub Pages，源码和文章都在 GitHub 上
 - 支持深色模式、本地搜索、响应式布局
 
