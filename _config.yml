@@ -40,7 +40,7 @@ external_link:
   exclude: ''
 filename_case: 0
 render_drafts: false
-post_asset_folder: false
+post_asset_folder: true
 relative_link: false
 future: true
 syntax_highlighter: highlight.js
@@ -106,3 +106,8 @@ deploy:
   branch: master
   message: "Site updated: {{ now('yyyy-MM-dd HH:mm:ss') }}"
   force: true
+
+# 让 post_asset_folder 里的相对路径图片能被正确解析
+marked:
+  prependRoot: true
+  postAsset: true
